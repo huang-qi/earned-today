@@ -1,0 +1,57 @@
+name: Appearance catalog
+
+on:
+  pull_request:
+    paths:
+      - 'examples/**'
+      - 'catalog/v1/**'
+      - 'schemas/appearance-v1.schema.json'
+      - 'scripts/check_appearance.py'
+      - 'scripts/build_catalog.py'
+      - 'scripts/review_appearance.py'
+      - 'tests/test_community.py'
+      - 'scripts/verify.py'
+      - '.github/workflows/appearances.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'examples/**'
+      - 'catalog/v1/**'
+      - 'schemas/appearance-v1.schema.json'
+      - 'scripts/check_appearance.py'
+      - 'scripts/build_catalog.py'
+      - 'scripts/review_appearance.py'
+      - 'tests/test_community.py'
+      - 'scripts/verify.py'
+      - '.github/workflows/appearances.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 2
+      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+        with:
+          version: latest-known
+          require-checksums: true
+          enable-cache: false
+      - name: Check submission and update behavior
+        run: uv run --no-project scripts/verify.py --community-only
+      - name: Verify source files, version increments, ZIPs and previews
+        shell: bash
+        run: |
+          set -euo pipefail
+          # On pull_request the merge commit's first parent is the target branch.
+          base=()
+          if git cat-file -e 'HEAD^1:catalog/v1/index.json' 2>/dev/null; then
+            git show 'HEAD^1:catalog/v1/index.json' > "$RUNNER_TEMP/catalog-base.json"
+            base=(--base-index "$RUNNER_TEMP/catalog-base.json")
+          fi
+          uv run --no-project scripts/build_catalog.py --check "${base[@]}"

@@ -1,0 +1,36 @@
+name: 问题反馈
+description: 报告计薪、窗口、外观或安装问题。
+title: "【问题】"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请用示例工资复现。不要贴真实收入、完整作息、设置文件、个人路径或访问令牌。
+        公开仓库的附件可被他人访问。截图前请先隐藏金额。
+  - type: input
+    id: version
+    attributes:
+      label: 应用版本与下载渠道
+      placeholder: "例如 0.15.0-beta.1，Mac测试包"
+    validations:
+      required: true
+  - type: textarea
+    id: system
+    attributes:
+      label: 系统与显示环境
+      description: 系统版本、处理器架构、屏幕缩放和显示器数量。外观问题请写主题、角色、来源和版本。
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 重现步骤
+      description: 从打开挂件开始，写清操作顺序和重现频率。计薪问题请使用虚构的金额和日期。
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: 预期和实际结果
+    validations:
+      required: true

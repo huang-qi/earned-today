@@ -1,0 +1,46 @@
+name: Desktop checks
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  desktop:
+    name: Test and package / ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-15, windows-2025]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 35
+    env:
+      PYTHONUTF8: "1"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d
+        with:
+          version: latest-known
+          require-checksums: true
+          enable-cache: false
+      - name: Install SDL3 on macOS
+        if: runner.os == 'macOS'
+        run: brew install sdl3 pkg-config
+      - name: Check privacy in the card viewer
+        run: node tests/album-privacy.mjs
+      - name: Test code and appearance packs, then verify the native package
+        run: uv run --no-project scripts/verify.py --package build/ci
+      - name: Retain the tested ZIP for manual review
+        if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          path: build/ci/*.zip
+          archive: false
+          if-no-files-found: error
+          retention-days: 7

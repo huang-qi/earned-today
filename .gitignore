@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+build/
+dist/
+.DS_Store
+/target/
+.env
+.env.*
+*.log
+*.dSYM/
+*.app/
+/settings.json
+/album.json
+/appearances/

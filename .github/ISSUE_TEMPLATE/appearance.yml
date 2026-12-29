@@ -1,0 +1,57 @@
+name: 外观投稿
+description: 拖入一个角色的 ZIP，提交新外观或更新已有版本。
+title: "【外观投稿】"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        标题请写主题、角色和版本，例如「森林打怪 · 兔骑士 v2」。每次提交一个角色。
+        请先在挂件中导入并试玩。附件上传后即可公开访问，请先隐藏金额并检查图片和文件中的个人信息。
+  - type: textarea
+    id: pack
+    attributes:
+      label: 外观包
+      description: 将 ZIP 拖到这里，等上传完成后再提交。也可以粘贴无需登录的 HTTPS 下载链接。上限 16 MiB。
+    validations:
+      required: true
+  - type: input
+    id: identity
+    attributes:
+      label: 主题 ID、角色 ID 和版本
+      description: 填写 manifest.json 中的 theme.id、role.id 和 version。更新请附原投稿链接。
+      placeholder: "demo.forest / rabbit / 2"
+    validations:
+      required: true
+  - type: input
+    id: author
+    attributes:
+      label: 展示署名
+      description: 请使用与 manifest.json 中 author 相同的昵称。
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: 素材来源
+      description: 分别列出主角、交互对象、昼夜背景、动作与彩蛋、四件战利品。原创项注明原创，改编或合作项写明原作者、来源链接、署名和允许的分发范围。
+    validations:
+      required: true
+  - type: textarea
+    id: tested
+    attributes:
+      label: 试用记录
+      description: 在哪个系统和挂件版本测试过？列出已检查的导入、试玩、日夜、迷你、掉落和重启，未测项如实注明。
+    validations:
+      required: true
+  - type: textarea
+    id: preview
+    attributes:
+      label: 预览与更新说明
+      description: 可拖入日景、夜景或收获动作的预览图。没有独立夜景可写「自动夜景」。更新时请说明改动。
+  - type: checkboxes
+    id: publish
+    attributes:
+      label: 公开展示
+      options:
+        - label: 我确认这些素材可以按上述署名在外观目录中公开展示和分发。
+          required: true

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "packs": [
+    {
+      "theme": {
+        "id": "demo.forest",
+        "name": "森林打怪"
+      },
+      "role": {
+        "id": "rabbit",
+        "name": "兔骑士"
+      },
+      "author": "Earned Today",
+      "version": 1,
+      "schemaVersion": 1,
+      "minAppVersion": "0.5.0",
+      "preview": "demo.forest-rabbit-v1.png",
+      "url": "demo.forest-rabbit-v1.zip",
+      "bytes": 95271,
+      "sha256": "46bd2c831dc3d7651de9fe85fe13e82faa4be5cc9dca04dec8d5c152e55c286e",
+      "previewSha256": "063066b64d92a6a676c2a62456a1e48a69e93793c6dc132cc0c56efd14595e19"
+    }
+  ]
+}

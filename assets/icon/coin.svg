@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="1024" height="1024">
+  <title>工位爆金币</title>
+  <!-- The four 24-unit margins are measured from the blue tile. -->
+  <path fill="#1737C7" d="M94 22H162
+    C183 22 198 22 210 28 A40.2492 40.2492 0 0 1 228 46 C234 58 234 73 234 94 V162
+    C234 183 234 198 228 210 A40.2492 40.2492 0 0 1 210 228 C198 234 183 234 162 234 H94
+    C73 234 58 234 46 228 A40.2492 40.2492 0 0 1 28 210 C22 198 22 183 22 162 V94
+    C22 73 22 58 28 46 A40.2492 40.2492 0 0 1 46 28 C58 22 73 22 94 22Z"/>
+  <!-- The stand, base and 120 x 80 screen share a center at x=112. -->
+  <path fill="none" stroke="#59E5D9" stroke-width="12" stroke-linecap="round"
+        d="M82.5 102H64A12 12 0 0 0 52 114V170A12 12 0 0 0 64 182H160A12 12 0 0 0 172 170V151.5
+           M112 182V204M90 204H134"/>
+  <!-- A 4:3 diagonal from the tail joint to the coin. The mouth follows
+       the same center as the coin, with a 12-unit band of blue between. -->
+  <g transform="matrix(.8 -.6 .6 .8 104 132)">
+    <path fill="#FFFFFF" d="M0 -6
+      C15 -33 45 -52 72.2872 -26 A38 38 0 0 0 72.2872 26 C45 52 15 33 0 6
+      Q-9 19 -28 19 Q-28 8 -20 0 Q-28 -8 -28 -19 Q-9 -19 0 -6Z"/>
+    <circle cx="41" cy="-14.5" r="8" fill="#1737C7"/>
+  </g>
+  <circle cx="184" cy="72" r="26" fill="#FFD33D"/>
+  <path d="M173 59L184 71L195 59M184 71V86M174 71H194M174 79H194"
+        fill="none" stroke="#1737C7" stroke-width="5.25" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

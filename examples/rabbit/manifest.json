@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "version": 1,
+  "author": "Earned Today",
+  "theme": { "id": "demo.forest", "name": "森林打怪" },
+  "role": { "id": "rabbit", "name": "兔骑士" },
+  "note": "兔骑士挥剑，叶芽怪掉落金币。",
+  "sheet": { "scale": 1, "columns": 8, "rows": 4 },
+  "clips": {
+    "idle": { "start": 0, "count": 8, "fps": 4 },
+    "earn": { "start": 8, "count": 12, "fps": 12 },
+    "rest": { "start": 20, "count": 8, "fps": 4 }
+  },
+  "drop": { "frame": 4, "x": 218, "y": 88 },
+  "loot": { "title": "战利品", "levels": ["金币", "钱袋", "宝箱", "皇冠", "金库"] }
+}

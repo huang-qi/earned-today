@@ -1,0 +1,71 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; font-src data:; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>工位爆金币 · 收工图鉴</title>
+<!-- __NOTICES__ -->
+<style>/*EDITION_STYLE*/
+/*STYLE*/</style>
+<header>
+ <div class="brand"><img alt="" src="data:image/svg+xml;base64,__ICON__"><b>收工图鉴</b></div>
+ <nav class="switch" aria-label="图鉴栏目"><button id="gallery">角色卡</button><button id="moments">纪念册</button><button id="daily">今日收工</button><button id="report">月报</button></nav>
+ <button id="help">获取规则</button>
+</header>
+<main>
+<section class="shelf">
+ <div class="row" id="browse"><div class="role"><select id="actor" aria-label="浏览角色，不切换挂件"></select><span>⌄</span></div><button class="border" id="wish"></button><strong id="score"></strong><button id="pondLink">橘猫的工作日 ↗</button></div>
+ <div class="row filters" id="filters"><button id="all">全部</button><button id="mine">已获得</button>
+  <select id="grade" aria-label="筛选稀有度"><option value="">全部品质</option><option value="0">N 普通</option><option value="1">R 稀有</option><option value="2">SR 史诗</option><option value="3">SSR 传说</option></select>
+  <button id="latest" hidden>最近入藏 ↗</button><span id="lockNote">入藏后揭晓卡面</span>
+ </div>
+ <div id="intro" hidden><b></b><p></p></div>
+ <div id="summary" hidden></div>
+ <div id="list" tabindex="0" aria-label="卡片列表"></div>
+ <div id="milestone">
+  <div class="row"><div class="status"><b id="stats"></b><div id="rule"></div></div>
+    <canvas id="token" width="88" height="88" aria-hidden="true"></canvas>
+    <div id="stamps" aria-label="印章进度"><i></i><i></i><i></i></div>
+    <button id="gift">领取</button>
+  </div>
+  <div id="advanced"><div class="row"><span id="rate"></span><span id="active"></span></div><div id="progress"><div></div></div></div>
+ </div>
+ <div class="row foot"><span id="total"></span><button id="calendar" hidden>设置纪念日</button><span id="keys">← → 翻卡　 Esc 返回</span></div>
+</section>
+<aside>
+ <button id="backGrid">‹　返回图鉴</button>
+ <div id="artboard"><div id="frame"><canvas width="1080" height="1440" id="poster"></canvas><div id="foil" hidden></div></div></div>
+ <div id="meta">
+ <div class="row"><b id="title">加载卡面…</b><button id="prev" aria-label="上一张">←</button><button id="next" aria-label="下一张">→</button></div>
+ <h2 id="cardName"></h2><p id="story"></p><div id="siblings"></div>
+ <div id="date"></div>
+ <label id="caption" hidden>卡面标题<input id="mood" maxlength="12" autocomplete="off" placeholder="写一句今天的心情"></label>
+ <label id="reveal" hidden><input type="checkbox" id="amount">本次附上当前金额</label>
+ <div id="info" aria-live="polite"></div>
+ <div id="actions" class="row output"><button id="save">保存高清图</button><button class="border" id="copy">复制</button><button class="border" id="share">分享</button></div>
+ <button id="dailyLink">制作今日收工卡 ↗</button>
+ </div>
+</aside>
+</main>
+<dialog id="rules">
+ <div class="row"><b>怎么收集卡片</b><button id="dismiss" aria-label="关闭规则">✕</button></div>
+ <p>首次开工送一张普通卡。此后每天可领一次，错过不清零。每攒 3 枚印章自动换一张，抽中卡片也保留已有印章。</p>
+ <table><thead><tr><th>来源</th><th>N</th><th>R</th><th>SR</th><th>SSR</th><th>印章</th></tr></thead>
+ <tbody><tr><th>每日</th><td>14.5%</td><td>6%</td><td>2%</td><td>0.5%</td><td>77%</td></tr>
+ <tr><th>高级</th><td>—</td><td>65%</td><td>30%</td><td>5%</td><td>—</td></tr></tbody></table>
+ <p>每 5 个计薪日自动入藏一张高级卡。每满 10,000 枚可提前获得本轮奖励，同轮不重复发。全天均摊在零点结算，按工作时间则在下班时结算并跳过休息日。</p>
+ <p>同一角色连续 5 次高级奖励未出传说，下次优先发 SSR，期间获得 SSR 会重新计数。表中为起始概率。集齐前不重复，缺货先升级，再补剩下的最高品质。集齐 30 张解锁金色头像框，此后同卡记次数。</p>
+ <p>浏览不影响挂件。设为心愿后，每日和高级卡都给心愿角色。未收录的外观暂停收集。未获得的卡片只显示卡背，按品质筛选时只看已获得的卡。试玩和示例工资不计入收藏。</p>
+ <div id="dates"><hr><b>纪念日</b>
+ <label>每月发薪日<select id="payday"><option value="0">未设置</option></select></label>
+ <p>遇到短月取最后一天。春节按你的实际排班设置，填两个日期或全部留空。当天使用即可获得纪念卡。</p>
+ <label>春节前最后工作日<input type="date" id="leave"></label><label>春节后首个工作日<input type="date" id="back"></label>
+ <div class="row"><span id="dateError" role="status"></span><button id="applyDates">保存纪念日</button></div>
+ </div>
+</dialog>
+<dialog id="zoom"><button aria-label="关闭大图">×</button><canvas width="1080" height="1440"></canvas></dialog>
+<div role="status" id="toast" hidden></div>
+<script>
+const deck=__DECK__,sheets={/*SHEETS*/},initial=__STATE__
+/*EDITION*/
+/*CARDS*/
+/*ALBUM*/
+</script></html>
