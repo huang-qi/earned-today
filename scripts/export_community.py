@@ -19,6 +19,10 @@ FILES = (
     ".github/ISSUE_TEMPLATE/appearance.yml",
     ".github/workflows/appearances.yml",
     "docs/appearance-publishing.md",
+    "docs/skin-guide.md",
+    "docs/skin-brief.md",
+    "scripts/make_static_skin.py",
+    "tests/test_static_skin.py",
     "scripts/build_catalog.py",
     "scripts/check_appearance.py",
     "scripts/review_appearance.py",
@@ -44,6 +48,7 @@ def export(output):
         (stage / ".gitignore").write_text(".DS_Store\n__pycache__/\n.venv/\n.env*\n", encoding="utf-8")
         (stage / "README.md").write_text(
             "# 工位爆金币 · 外观社区\n\n"
+            "[一张图制作皮肤](docs/skin-guide.md) · [外观需求单](docs/skin-brief.md)\n\n"
             "[下载兔骑士模板](examples/rabbit-v1.zip) · [投稿与审核](docs/appearance-publishing.md) · "
             "[浏览目录](catalog/v1/index.json)\n\n"
             "[代码许可](LICENSE) · [示例美术许可](ASSETS.md)\n\n"

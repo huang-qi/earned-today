@@ -6,7 +6,7 @@
 
 <img src="resources/forest-preview.png" width="296" alt="青苔森林的兔骑士"> <img src="resources/autumn-preview.png" width="296" alt="枫糖森林的兔骑士">
 
-**0.15.0-beta.1** · 首批测试面向Apple Silicon Mac。[Windows 11 x64](docs/windows.md)处于移植验证阶段。
+**0.15.0-beta.1** · 首批测试面向Apple Silicon Mac。当前提供[源代码](https://github.com/huang-qi/earned-today/archive/refs/heads/main.zip)和[本机构建说明](#从源码构建)。[Windows 11 x64](docs/windows.md)处于移植验证阶段。
 
 ## 开始使用
 
@@ -28,7 +28,9 @@ Mac挂件有焦点时按`⌘G`。四位内置角色各有30张卡，合计120张
 
 将[兔骑士示例](examples/rabbit-v1.zip)拖入挂件，或在设置中导入ZIP。外观可以安装、更新、回退或移除。用户选择的来源与内置外观分开保存。打开商城时从[公开目录](catalog/v1/index.json)读取索引和预览，点下载后才获取ZIP。首批提供兔骑士示例，欢迎[提交原创外观](https://github.com/huang-qi/earned-today/issues/new?template=appearance.yml)。将环境变量`EARNED_CATALOG_URL`设为空字符串即可切换为离线示例。
 
-制作外观可复制[示例目录](examples/rabbit/)，修改署名、标识和素材。[清单规范](schemas/appearance-v1.schema.json)和[投稿流程](docs/appearance-publishing.md)列出了尺寸、版本和审核要求。每个包只包含清单和PNG图片，卡组另行管理。
+**想把自己的角色放到桌面上？** 准备一张横图、角色名和署名，按[一张图制作皮肤](docs/skin-guide.md)生成可直接导入的ZIP。请人制作动画时，可以直接填写[外观需求单](docs/skin-brief.md)。
+
+制作动态外观可复制[示例目录](examples/rabbit/)，修改署名、标识和素材。[清单规范](schemas/appearance-v1.schema.json)和[投稿流程](docs/appearance-publishing.md)列出了尺寸、版本和审核要求。每个包只包含清单和PNG图片，卡组另行管理。
 
 ## 存储与卸载
 

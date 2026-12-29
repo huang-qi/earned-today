@@ -10,6 +10,8 @@ on:
       - 'scripts/build_catalog.py'
       - 'scripts/review_appearance.py'
       - 'tests/test_community.py'
+      - 'scripts/make_static_skin.py'
+      - 'tests/test_static_skin.py'
       - 'scripts/verify.py'
       - '.github/workflows/appearances.yml'
   push:
@@ -22,6 +24,8 @@ on:
       - 'scripts/build_catalog.py'
       - 'scripts/review_appearance.py'
       - 'tests/test_community.py'
+      - 'scripts/make_static_skin.py'
+      - 'tests/test_static_skin.py'
       - 'scripts/verify.py'
       - '.github/workflows/appearances.yml'
 
