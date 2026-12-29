@@ -40,7 +40,7 @@ def main():
             if args.package.exists():
                 parser.error("打包请指定新目录")
             subprocess.run(["scripts/package-mac.sh", args.package], check=True, env=env)
-            archive, = args.package.glob("工位爆金币-mac-*.zip")
+            archive, = args.package.glob("工位爆金币-*-mac-*.zip")
             subprocess.run(["unzip", "-tq", archive], check=True)
         else:
             parser.error("当前平台暂未提供打包检查")
