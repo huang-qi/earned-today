@@ -11,7 +11,9 @@
   <a href="https://github.com/huang-qi/earned-today/releases/tag/v0.15.0-beta.1">0.15.0 Beta 1</a>　·　<a href="docs/install.md">安装和首次打开</a>　·　<a href="docs/skin-guide.md">自制皮肤</a>　·　<a href="https://github.com/huang-qi/earned-today/issues/new?template=bug.yml">反馈问题</a>
 </p>
 
-**工位爆金币**是一款桌面工资挂件。填好工资和上下班时间，看着橘猫钓鱼、狗头补兵、凯丽强化铁勺。攒够一个面值，战利品就掉进桌面。点一下眼睛，金额和收藏一起隐藏。
+**工位爆金币**是我出于个人爱好做的一款桌面工资挂件。填好工资和上下班时间，看着橘猫钓鱼、狗头补兵、凯丽强化铁勺。攒够一个面值，战利品就掉进桌面。点一下眼睛，金额和收藏一起隐藏。
+
+欢迎非营利分享和分发。如果遇到Bug，欢迎[提Issue](https://github.com/huang-qi/earned-today/issues/new?template=bug.yml)。附上系统版本和复现步骤就好，截图时记得隐藏工资。
 
 | [Mac版下载](https://github.com/huang-qi/earned-today/releases/download/v0.15.0-beta.1/Earned-Today-0.15.0-beta.1-macOS-arm64.zip) | [Windows版下载](https://github.com/huang-qi/earned-today/releases/download/v0.15.0-beta.1/Earned-Today-0.15.0-beta.1-Windows-x64.zip) |
 | :--- | :--- |
