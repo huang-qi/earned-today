@@ -19,6 +19,44 @@
       "bytes": 95271,
       "sha256": "46bd2c831dc3d7651de9fe85fe13e82faa4be5cc9dca04dec8d5c152e55c286e",
       "previewSha256": "063066b64d92a6a676c2a62456a1e48a69e93793c6dc132cc0c56efd14595e19"
+    },
+    {
+      "theme": {
+        "id": "rift.lol",
+        "name": "LOL"
+      },
+      "role": {
+        "id": "pass",
+        "name": "狗头"
+      },
+      "author": "工位爆金币",
+      "version": 1,
+      "schemaVersion": 1,
+      "minAppVersion": "0.7.0",
+      "preview": "rift.lol-pass-v1.png",
+      "url": "rift.lol-pass-v1.zip",
+      "bytes": 3488569,
+      "sha256": "bc82711c2df50ba1761de280e920a7dacc0489b0167245be1dd3067a0d4bb14b",
+      "previewSha256": "5bc91a17a169b234ce864b5614a7f3a33d46cbf4998c082a51ad38d80da6803f"
+    },
+    {
+      "theme": {
+        "id": "studio.dungeon",
+        "name": "DNF"
+      },
+      "role": {
+        "id": "kiri",
+        "name": "凯丽"
+      },
+      "author": "工位爆金币",
+      "version": 3,
+      "schemaVersion": 1,
+      "minAppVersion": "0.7.0",
+      "preview": "studio.dungeon-kiri-v3.png",
+      "url": "studio.dungeon-kiri-v3.zip",
+      "bytes": 12049079,
+      "sha256": "addb4779f1802a92f9c6cf385395b7d885d8eba95ef8df3e0f1004a9b7f42098",
+      "previewSha256": "988280ac3346db8f92b067eaf02add46a95fece114a20064594e435c121e818a"
     }
   ]
 }

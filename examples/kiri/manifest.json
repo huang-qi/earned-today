@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "version": 3,
+  "author": "工位爆金币",
+  "theme": { "id": "studio.dungeon", "name": "DNF" },
+  "role": { "id": "kiri", "name": "凯丽" },
+  "note": "铁勺也能上 +15？点凯丽试玩。",
+  "sheet": { "scale": 4, "columns": 5, "rows": 9 },
+  "clips": {
+    "idle": { "start": 0, "count": 6, "fps": 3 },
+    "earn": { "start": 6, "count": 20, "fps": 10 },
+    "bonus": { "start": 26, "count": 15, "fps": 5 },
+    "rest": { "start": 41, "count": 4, "fps": 2 }
+  },
+  "drop": { "frame": 11, "x": 232, "y": 92 },
+  "loot": { "title": "强化背包", "levels": ["金币", "无色小晶块", "一次性强化器", "装备强化保护券", "+13 铁勺"] },
+  "effects": { "preset": "mechanical", "accent": "#FFC34E", "intensity": 0.8 }
+}

@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "version": 1,
+  "author": "工位爆金币",
+  "theme": {
+    "id": "rift.lol",
+    "name": "LOL"
+  },
+  "role": {
+    "id": "pass",
+    "name": "狗头"
+  },
+  "note": "挥杖补兵，普通兵亮出 +3，彩蛋追加一辆炮车亮出 +12。",
+  "sheet": {
+    "scale": 2,
+    "columns": 10,
+    "rows": 6
+  },
+  "clips": {
+    "idle": {
+      "start": 0,
+      "count": 12,
+      "fps": 6
+    },
+    "earn": {
+      "start": 12,
+      "count": 22,
+      "fps": 20
+    },
+    "bonus": {
+      "start": 34,
+      "count": 22,
+      "fps": 20
+    },
+    "rest": {
+      "start": 56,
+      "count": 4,
+      "fps": 2
+    }
+  },
+  "drop": {
+    "frame": 8,
+    "x": 203,
+    "y": 88
+  },
+  "loot": {
+    "title": "装备栏",
+    "levels": [
+      "金币",
+      "蓝水晶",
+      "耀光",
+      "三相之力",
+      "神装库"
+    ]
+  },
+  "effects": {
+    "preset": "arcade",
+    "accent": "#FFCA49",
+    "intensity": 0.85
+  }
+}
