@@ -2,9 +2,13 @@
 
 记录版本、提交号、ZIP的SHA-256、系统版本、机型、显示缩放、测试日期、测试人和未测项。使用独立用户和虚构工资。
 
-## 签名和公证
+## 测试版
 
-默认打包使用本地临时签名，只用于开发验证。公开下载包使用Developer ID Application证书，并配置[Apple公证](https://developer.apple.com/documentation/security/notarizing-macos-software-before-distribution)所需的钥匙串配置。凭据保存在本机，禁止写入仓库。
+0.15.0-beta.1采用本地临时签名。发布页注明支持架构、签名状态、实测范围和校验值。[首次打开步骤](install.md#mac)与该版本的ZIP对应，文件更新后要重新核对文件名和摘要。
+
+## 正式版签名和公证
+
+正式版使用Developer ID Application证书，并配置[Apple公证](https://developer.apple.com/documentation/security/notarizing-macos-software-before-distribution)所需的钥匙串配置。凭据保存在本机，禁止写入仓库。
 
 1. 在干净的源码副本运行README中的回归测试。核对代码、美术和第三方许可，检查商城目录及投稿表单。
 2. 将`EARNED_SIGN_ID`设为本机Developer ID Application签名身份。如需线上商城，将`EARNED_CATALOG_URL`设为审核通过的HTTPS索引地址。运行`scripts/package-mac.sh build/signed`。核对主程序、动态库、版本与ZIP摘要。
@@ -20,4 +24,4 @@
 - [ ] 在「今日收工」附上示例金额，分别改标题、切卡、放大后切到其他窗口、导出和取消。确认主图及放大图都清除金额。核对迷你、设置、图鉴和分享图的隐私状态。
 - [ ] 检查导入ZIP、商城安装、切换来源、更新、回退、移除、断网、损坏文件和不兼容版本。测试未收录角色的提示。未启用线上商城时记录实际测试的目录。
 
-计薪偏差、收入外露、数据丢失或坏包覆盖旧包会阻止发布。当某个平台缺少构建或实机验收时，暂停该平台的下载。保留测试证据和回退方案。
+计薪偏差、收入外露、数据丢失或坏包覆盖旧包会阻止发布。测试版按平台列出未测项。正式版须在目标平台完成构建和实机验收。保留测试证据和回退方案。

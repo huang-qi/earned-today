@@ -1,8 +1,10 @@
 # Windows 11 x64测试版
 
-首个测试目标是Windows 11 x64。挂件沿用Rust计薪、外观包和收集规则，使用SDL3绘制。Windows构建与实机验收都通过后再开放下载。
+[下载Windows 11 x64测试版](https://github.com/huang-qi/earned-today/releases/download/v0.15.0-beta.1/Earned-Today-0.15.0-beta.1-Windows-x64.zip) · [安装说明](install.md#windows)
 
-## 获取候选包
+Windows使用SDL3绘制。已通过自动打包和解压后的首帧检查，仍需实机验证透明窗口、多屏缩放、中文输入和托盘。测试版未做Windows代码签名。
+
+## 维护者获取候选包
 
 在GitHub的Actions中选择[Desktop checks](../.github/workflows/rust.yml)，点Run workflow，选择`main`。Windows和Mac分别执行测试和打包。在成功的Windows任务日志中找到SHA-256，从本次运行的Artifacts下载`工位爆金币-windows-x64.zip`，核对提交和摘要。文件保留7天。登录后拥有仓库读取权限的用户可[下载构建产物](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/download-workflow-artifacts)。提交和拉取请求仅执行检查。
 
