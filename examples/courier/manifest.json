@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "version": 2,
+  "author": "工位爆金币",
+  "theme": { "id": "desk.ark", "name": "明日方舟" },
+  "role": { "id": "courier", "name": "雪豹信使" },
+  "note": "偷看一眼寻访包，六星彩光吓得她赶紧拉回去。",
+  "sheet": { "scale": 4, "columns": 5, "rows": 8 },
+  "clips": {
+    "idle": { "start": 0, "count": 5, "fps": 3 },
+    "earn": { "start": 5, "count": 14, "fps": 11 },
+    "bonus": { "start": 19, "count": 17, "fps": 8 },
+    "rest": { "start": 36, "count": 4, "fps": 2 }
+  },
+  "drop": { "frame": 6, "x": 233, "y": 90 },
+  "loot": { "title": "仓库", "levels": ["龙门币", "赤金", "合成玉", "至纯源石", "集装箱"] },
+  "effects": { "preset": "arcade", "accent": "#FFBE45", "intensity": 0.68 }
+}

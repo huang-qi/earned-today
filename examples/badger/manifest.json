@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "version": 2,
+  "author": "工位爆金币",
+  "theme": { "id": "desk.delta", "name": "三角洲行动" },
+  "role": { "id": "badger", "name": "跑刀獾" },
+  "note": "大坝工地摸鸟窝，哈夫币到手。怎么还多了个跟班？",
+  "sheet": { "scale": 4, "columns": 5, "rows": 7 },
+  "clips": {
+    "idle": { "start": 0, "count": 5, "fps": 3 },
+    "earn": { "start": 5, "count": 12, "fps": 10 },
+    "bonus": { "start": 17, "count": 14, "fps": 7 },
+    "rest": { "start": 31, "count": 4, "fps": 2 }
+  },
+  "drop": { "frame": 5, "x": 195, "y": 104 },
+  "loot": { "title": "物资", "levels": ["哈夫币", "万足金条", "显卡", "非洲之心", "保险箱"] },
+  "effects": { "preset": "soft", "accent": "#FFBD54", "intensity": 0.75 }
+}

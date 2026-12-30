@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "version": 5,
+  "author": "工位爆金币",
+  "theme": {
+    "id": "island.maple",
+    "name": "冒险岛"
+  },
+  "role": {
+    "id": "thief",
+    "name": "飞侠"
+  },
+  "note": "飞侠使出二连击。再现身时，他正踩在鳄鱼背上冲浪！",
+  "sheet": {
+    "scale": 4,
+    "columns": 5,
+    "rows": 9
+  },
+  "clips": {
+    "idle": {
+      "start": 0,
+      "count": 5,
+      "fps": 3
+    },
+    "earn": {
+      "start": 5,
+      "count": 17,
+      "fps": 11
+    },
+    "bonus": {
+      "start": 22,
+      "count": 19,
+      "fps": 8
+    },
+    "rest": {
+      "start": 41,
+      "count": 4,
+      "fps": 2
+    }
+  },
+  "drop": {
+    "frame": 10,
+    "x": 117,
+    "y": 88
+  },
+  "loot": {
+    "title": "道具栏",
+    "levels": [
+      "金币",
+      "红色药水",
+      "废弃都市回城卷",
+      "短刀",
+      "钱袋"
+    ]
+  },
+  "effects": {
+    "preset": "pixel",
+    "accent": "#FFAE21",
+    "intensity": 0.76
+  }
+}

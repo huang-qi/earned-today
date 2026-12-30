@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "version": 2,
+  "author": "工位爆金币",
+  "theme": { "id": "desk.delta", "name": "三角洲行动" },
+  "role": { "id": "dam-mouse", "name": "大坝鼠鼠" },
+  "note": "东楼经理室，搜完就撤。等等，柜子里有光！",
+  "sheet": { "scale": 4, "columns": 5, "rows": 9 },
+  "clips": {
+    "idle": { "start": 0, "count": 5, "fps": 3 },
+    "earn": { "start": 5, "count": 16, "fps": 12 },
+    "bonus": { "start": 21, "count": 20, "fps": 9 },
+    "rest": { "start": 41, "count": 4, "fps": 2 }
+  },
+  "drop": { "frame": 7, "x": 185, "y": 82 },
+  "loot": { "title": "物资", "levels": ["哈夫币", "万足金条", "显卡", "非洲之心", "保险箱"] },
+  "effects": { "preset": "mechanical", "accent": "#59EBBB", "intensity": 0.72 }
+}

@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "version": 4,
+  "author": "工位爆金币",
+  "theme": {
+    "id": "desk.hok",
+    "name": "王者荣耀"
+  },
+  "role": {
+    "id": "luban",
+    "name": "鲁班七号"
+  },
+  "note": "三连射后臂炮卡壳。鲁班伸手一拍，把自己轰了个跟头。",
+  "sheet": {
+    "scale": 4,
+    "columns": 5,
+    "rows": 9
+  },
+  "clips": {
+    "idle": {
+      "start": 0,
+      "count": 6,
+      "fps": 4
+    },
+    "earn": {
+      "start": 6,
+      "count": 19,
+      "fps": 12
+    },
+    "bonus": {
+      "start": 25,
+      "count": 19,
+      "fps": 8
+    },
+    "rest": {
+      "start": 44,
+      "count": 1,
+      "fps": 1
+    }
+  },
+  "drop": {
+    "frame": 5,
+    "x": 169,
+    "y": 78
+  },
+  "effects": {
+    "preset": "pixel",
+    "accent": "#FFBF37",
+    "intensity": 0.73
+  },
+  "loot": {
+    "title": "装备",
+    "levels": [
+      "铁剑",
+      "风暴巨剑",
+      "无尽战刃",
+      "影刃",
+      "强者破军"
+    ]
+  }
+}

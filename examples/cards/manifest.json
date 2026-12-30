@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "version": 2,
+  "author": "工位爆金币",
+  "theme": { "id": "rift.lol", "name": "LOL" },
+  "role": { "id": "cards", "name": "卡牌" },
+  "note": "黄牌定住法师兵。骰子停在一点，又翻成了六！",
+  "sheet": { "scale": 4, "columns": 5, "rows": 7 },
+  "clips": {
+    "idle": { "start": 0, "count": 5, "fps": 3 },
+    "earn": { "start": 5, "count": 12, "fps": 10 },
+    "bonus": { "start": 17, "count": 14, "fps": 7 },
+    "rest": { "start": 31, "count": 4, "fps": 2 }
+  },
+  "drop": { "frame": 8, "x": 216, "y": 94 },
+  "loot": { "title": "装备栏", "levels": ["金币", "蓝水晶", "耀光", "巫妖之祸", "神装库"] },
+  "effects": { "preset": "arcade", "accent": "#FFD14B", "intensity": 0.73 }
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "version": 2,
+  "author": "工位爆金币",
+  "theme": { "id": "studio.dungeon", "name": "DNF" },
+  "role": { "id": "abyss", "name": "深渊剑士" },
+  "note": "时间广场终于闪了，怎么是奶爸的毕业武器？",
+  "sheet": { "scale": 4, "columns": 5, "rows": 7 },
+  "clips": {
+    "idle": { "start": 0, "count": 5, "fps": 3 },
+    "earn": { "start": 5, "count": 12, "fps": 10 },
+    "bonus": { "start": 17, "count": 14, "fps": 7 },
+    "rest": { "start": 31, "count": 4, "fps": 2 }
+  },
+  "drop": { "frame": 5, "x": 217, "y": 83 },
+  "loot": { "title": "深渊背包", "levels": ["金币", "无色小晶块", "深渊派对邀请函", "史诗碎片", "史诗图鉴"] },
+  "effects": { "preset": "arcade", "accent": "#FFCA42", "intensity": 0.75 }
+}

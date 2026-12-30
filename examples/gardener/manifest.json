@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "version": 4,
+  "author": "工位爆金币",
+  "theme": {
+    "id": "desk.idv",
+    "name": "第五人格"
+  },
+  "role": {
+    "id": "gardener",
+    "name": "园丁"
+  },
+  "note": "园丁拔松了火箭，空椅却飞上了天。她刚抬头，椅子又掉了回来。",
+  "sheet": {
+    "scale": 4,
+    "columns": 5,
+    "rows": 9
+  },
+  "clips": {
+    "idle": {
+      "start": 0,
+      "count": 6,
+      "fps": 4
+    },
+    "earn": {
+      "start": 6,
+      "count": 19,
+      "fps": 10
+    },
+    "bonus": {
+      "start": 25,
+      "count": 19,
+      "fps": 8
+    },
+    "rest": {
+      "start": 44,
+      "count": 1,
+      "fps": 1
+    }
+  },
+  "drop": {
+    "frame": 13,
+    "x": 191,
+    "y": 108
+  },
+  "effects": {
+    "preset": "mechanical",
+    "accent": "#F2AE55",
+    "intensity": 0.73
+  },
+  "loot": {
+    "title": "庄园货币",
+    "levels": [
+      "线索",
+      "碎片",
+      "灵感",
+      "回声",
+      "窥镜"
+    ]
+  }
+}

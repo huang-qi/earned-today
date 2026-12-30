@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "version": 2,
+  "author": "工位爆金币",
+  "theme": { "id": "studio.dungeon", "name": "DNF" },
+  "role": { "id": "recycle", "name": "分解师" },
+  "note": "只分解了一枚戒指，怎么出了这么多无色？",
+  "sheet": { "scale": 4, "columns": 5, "rows": 8 },
+  "clips": {
+    "idle": { "start": 0, "count": 5, "fps": 3 },
+    "earn": { "start": 5, "count": 15, "fps": 11 },
+    "bonus": { "start": 20, "count": 16, "fps": 8 },
+    "rest": { "start": 36, "count": 4, "fps": 2 }
+  },
+  "drop": { "frame": 10, "x": 217, "y": 112 },
+  "loot": { "title": "材料背包", "levels": ["金币", "无色小晶块", "上级元素结晶", "神器灵魂", "材料仓库"] },
+  "effects": { "preset": "mechanical", "accent": "#94ECFF", "intensity": 0.75 }
+}

@@ -19,4 +19,4 @@ Noto Sans SC和Ma Shan Zheng字体及其子集适用各自的SIL Open Font Licen
 
 ## 可下载的主题外观
 
-[狗头](https://github.com/huang-qi/earned-today/tree/main/examples/stack)和[凯丽](https://github.com/huang-qi/earned-today/tree/main/examples/kiri)为玩家制作的主题外观。角色及相关游戏标识归各自权利人所有。项目提供适配挂件的图集、头像、战利品与动作配置。上文四套内置美术的授权范围仅适用于所列内容。
+[外观素材库](https://github.com/huang-qi/earned-today/blob/main/docs/skins.md)中的游戏题材外观为玩家制作。角色和相关游戏标识归各自权利人所有。项目提供适配挂件的图集、头像、战利品与动作配置。上文四套内置美术的授权范围仅适用于所列内容。

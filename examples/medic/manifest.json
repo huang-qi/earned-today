@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "version": 3,
+  "author": "工位爆金币",
+  "theme": {
+    "id": "desk.delta",
+    "name": "三角洲行动"
+  },
+  "role": {
+    "id": "medic",
+    "name": "蜂医"
+  },
+  "note": "蜂医锁定右管，搜索镜反弹，放大的竟是自己的眼睛。",
+  "sheet": {
+    "scale": 2,
+    "columns": 8,
+    "rows": 9
+  },
+  "clips": {
+    "idle": {
+      "start": 0,
+      "count": 8,
+      "fps": 4
+    },
+    "earn": {
+      "start": 8,
+      "count": 26,
+      "fps": 14
+    },
+    "bonus": {
+      "start": 34,
+      "count": 32,
+      "fps": 13
+    },
+    "rest": {
+      "start": 66,
+      "count": 6,
+      "fps": 2
+    }
+  },
+  "drop": {
+    "frame": 13,
+    "x": 131,
+    "y": 99
+  },
+  "effects": {
+    "preset": "mechanical",
+    "accent": "#64E7F6",
+    "intensity": 0.73
+  },
+  "loot": {
+    "title": "物资",
+    "levels": [
+      "哈夫币",
+      "万足金条",
+      "显卡",
+      "非洲之心",
+      "保险箱"
+    ]
+  }
+}

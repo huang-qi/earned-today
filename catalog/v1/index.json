@@ -22,6 +22,386 @@
     },
     {
       "theme": {
+        "id": "desk.ark",
+        "name": "明日方舟"
+      },
+      "role": {
+        "id": "bag",
+        "name": "寻访包"
+      },
+      "author": "工位爆金币",
+      "version": 3,
+      "schemaVersion": 1,
+      "minAppVersion": "0.7.0",
+      "preview": "desk.ark-bag-v3.png",
+      "url": "desk.ark-bag-v3.zip",
+      "bytes": 1397513,
+      "sha256": "8e1b82621cd50065d86e0b6b9be499ae9edcc8b63e979bceb4661e2fe4e76817",
+      "previewSha256": "0961e7373f094dddfe21bdd179ba08ad21b1a1efdd871082aba10fb13c52cea3"
+    },
+    {
+      "theme": {
+        "id": "desk.ark",
+        "name": "明日方舟"
+      },
+      "role": {
+        "id": "courier",
+        "name": "雪豹信使"
+      },
+      "author": "工位爆金币",
+      "version": 2,
+      "schemaVersion": 1,
+      "minAppVersion": "0.7.0",
+      "preview": "desk.ark-courier-v2.png",
+      "url": "desk.ark-courier-v2.zip",
+      "bytes": 15125925,
+      "sha256": "aea0037dc64b736bf3f90a0ef4f9bd954d8a92e41e22a7ae77a714f67f3ba034",
+      "previewSha256": "19d2b98d8f2a1e6ee10b2d9fbc497a2b2adb1037076289291a0996d77733ecdb"
+    },
+    {
+      "theme": {
+        "id": "desk.ark",
+        "name": "明日方舟"
+      },
+      "role": {
+        "id": "foreman",
+        "name": "海獭班长"
+      },
+      "author": "工位爆金币",
+      "version": 1,
+      "schemaVersion": 1,
+      "minAppVersion": "0.7.0",
+      "preview": "desk.ark-foreman-v1.png",
+      "url": "desk.ark-foreman-v1.zip",
+      "bytes": 12698570,
+      "sha256": "70a43d07b91f394b07f7abcd0e8cfc90eda1c5f5163f012edb2b329c75d75d7a",
+      "previewSha256": "0e433f08ffef90e390bee474f01b27958d32e426e203b885cd106f8862773a16"
+    },
+    {
+      "theme": {
+        "id": "desk.ark",
+        "name": "明日方舟"
+      },
+      "role": {
+        "id": "hamster",
+        "name": "电站仓鼠"
+      },
+      "author": "工位爆金币",
+      "version": 2,
+      "schemaVersion": 1,
+      "minAppVersion": "0.7.0",
+      "preview": "desk.ark-hamster-v2.png",
+      "url": "desk.ark-hamster-v2.zip",
+      "bytes": 16598607,
+      "sha256": "7aa7e1815cfbbb1a93f38b838fe58e1e11771a16fc0b210055183360855ff6a7",
+      "previewSha256": "fbcfe9625d1448f1c51793ef818a006a48d67e88e7658b4f9b98233775d338cb"
+    },
+    {
+      "theme": {
+        "id": "desk.ark",
+        "name": "明日方舟"
+      },
+      "role": {
+        "id": "lava",
+        "name": "炎熔"
+      },
+      "author": "工位爆金币",
+      "version": 3,
+      "schemaVersion": 1,
+      "minAppVersion": "0.7.0",
+      "preview": "desk.ark-lava-v3.png",
+      "url": "desk.ark-lava-v3.zip",
+      "bytes": 1298567,
+      "sha256": "6a91f43b0bd1f8a77c6e2186f591eeca27b4de2bff53382274d18aba9a184513",
+      "previewSha256": "bf436699e84c5d3abda389f9e1091a966c832d52ec2d42249d3c22035e6f1eb1"
+    },
+    {
+      "theme": {
+        "id": "desk.ark",
+        "name": "明日方舟"
+      },
+      "role": {
+        "id": "texas",
+        "name": "德克萨斯"
+      },
+      "author": "工位爆金币",
+      "version": 3,
+      "schemaVersion": 1,
+      "minAppVersion": "0.7.0",
+      "preview": "desk.ark-texas-v3.png",
+      "url": "desk.ark-texas-v3.zip",
+      "bytes": 1431036,
+      "sha256": "57ab517a288c3828054876f69febdfdcf23c40f507212a7f64a582fd8117b8eb",
+      "previewSha256": "1211211a289b60a7fcc7c2e2fb5d5510f89b199f0d7bfc8fe16a955ceade442a"
+    },
+    {
+      "theme": {
+        "id": "desk.delta",
+        "name": "三角洲行动"
+      },
+      "role": {
+        "id": "badger",
+        "name": "跑刀獾"
+      },
+      "author": "工位爆金币",
+      "version": 2,
+      "schemaVersion": 1,
+      "minAppVersion": "0.7.0",
+      "preview": "desk.delta-badger-v2.png",
+      "url": "desk.delta-badger-v2.zip",
+      "bytes": 10498872,
+      "sha256": "6d67026d6e9e4dc52babfcf1e2aa1e2e3945ba250b7d728379994909f7ed3963",
+      "previewSha256": "e2b9a509b2c41f4435d38ccfdd23760b6214ef9a2d07dee77dbd390b735f025d"
+    },
+    {
+      "theme": {
+        "id": "desk.delta",
+        "name": "三角洲行动"
+      },
+      "role": {
+        "id": "dam-mouse",
+        "name": "大坝鼠鼠"
+      },
+      "author": "工位爆金币",
+      "version": 2,
+      "schemaVersion": 1,
+      "minAppVersion": "0.7.0",
+      "preview": "desk.delta-dam-mouse-v2.png",
+      "url": "desk.delta-dam-mouse-v2.zip",
+      "bytes": 13018337,
+      "sha256": "8a98c18837e0e931bb447248480d87fd34b2dfbacfd1d11712e4aa15d97a2925",
+      "previewSha256": "7e5ec32c8e14a1426ae1f984b124a89397cdad26d8d0642225297cb895c70869"
+    },
+    {
+      "theme": {
+        "id": "desk.delta",
+        "name": "三角洲行动"
+      },
+      "role": {
+        "id": "goose",
+        "name": "丢包鹅"
+      },
+      "author": "工位爆金币",
+      "version": 2,
+      "schemaVersion": 1,
+      "minAppVersion": "0.7.0",
+      "preview": "desk.delta-goose-v2.png",
+      "url": "desk.delta-goose-v2.zip",
+      "bytes": 12150716,
+      "sha256": "a4f95dc5c4a48e439c402715b42a5b99fe400cb1717d5995bdd1810b041652cf",
+      "previewSha256": "1dec3939b358e7dea45d31ebbc9b926befeb14802fb35dba322b9e5e1d065537"
+    },
+    {
+      "theme": {
+        "id": "desk.delta",
+        "name": "三角洲行动"
+      },
+      "role": {
+        "id": "medic",
+        "name": "蜂医"
+      },
+      "author": "工位爆金币",
+      "version": 3,
+      "schemaVersion": 1,
+      "minAppVersion": "0.7.0",
+      "preview": "desk.delta-medic-v3.png",
+      "url": "desk.delta-medic-v3.zip",
+      "bytes": 2043106,
+      "sha256": "125ca78f8241e023f9e30b04f3b68632993162b2b6aef6008a4cad8e5d7c2fc8",
+      "previewSha256": "b7cd158c943bcfc2584259eefbc519d3c5f219b6be776f53ae08f1d2ee86a2b8"
+    },
+    {
+      "theme": {
+        "id": "desk.delta",
+        "name": "三角洲行动"
+      },
+      "role": {
+        "id": "shepherd",
+        "name": "牧羊人"
+      },
+      "author": "工位爆金币",
+      "version": 3,
+      "schemaVersion": 1,
+      "minAppVersion": "0.7.0",
+      "preview": "desk.delta-shepherd-v3.png",
+      "url": "desk.delta-shepherd-v3.zip",
+      "bytes": 2440180,
+      "sha256": "76e1d0f62f35a49207e67c56a8b7dae46acbe52a3b7ba3c9aac7d6d4bdfffe18",
+      "previewSha256": "21c470ac7a32ac97d8368581fc4e285808ae70e07ce45ccf5bd78464b8bc990e"
+    },
+    {
+      "theme": {
+        "id": "desk.delta",
+        "name": "三角洲行动"
+      },
+      "role": {
+        "id": "wolf",
+        "name": "红狼"
+      },
+      "author": "工位爆金币",
+      "version": 3,
+      "schemaVersion": 1,
+      "minAppVersion": "0.7.0",
+      "preview": "desk.delta-wolf-v3.png",
+      "url": "desk.delta-wolf-v3.zip",
+      "bytes": 2323076,
+      "sha256": "fa807c38d5eea394d5d691b90ad0f45210bf55e41bb65d1cf0600e5b50456ba7",
+      "previewSha256": "6ed6e2ecf1be02363b27216c61634a90bf1eb52c726496fc9617801fb59f7b09"
+    },
+    {
+      "theme": {
+        "id": "desk.hok",
+        "name": "王者荣耀"
+      },
+      "role": {
+        "id": "luban",
+        "name": "鲁班七号"
+      },
+      "author": "工位爆金币",
+      "version": 4,
+      "schemaVersion": 1,
+      "minAppVersion": "0.7.0",
+      "preview": "desk.hok-luban-v4.png",
+      "url": "desk.hok-luban-v4.zip",
+      "bytes": 5405518,
+      "sha256": "33414f73a1e98574b72d1d974d3aeed25de8d34925ead3405d92f58228d8950f",
+      "previewSha256": "d4a0050801296ae675179ad74143391fc78c93d99c0b1c0a978c211b2cef22c6"
+    },
+    {
+      "theme": {
+        "id": "desk.idv",
+        "name": "第五人格"
+      },
+      "role": {
+        "id": "gardener",
+        "name": "园丁"
+      },
+      "author": "工位爆金币",
+      "version": 4,
+      "schemaVersion": 1,
+      "minAppVersion": "0.7.0",
+      "preview": "desk.idv-gardener-v4.png",
+      "url": "desk.idv-gardener-v4.zip",
+      "bytes": 4786942,
+      "sha256": "789cd277309d98fce6ef7f2e454e931a3edaf688f33457f8de92126a3fb68a00",
+      "previewSha256": "f9aa7b6512e1a570ca2c27507bb40b1f2696eacf5b822aa2a3677c4c3656cbdd"
+    },
+    {
+      "theme": {
+        "id": "island.maple",
+        "name": "冒险岛"
+      },
+      "role": {
+        "id": "instructor",
+        "name": "神射手"
+      },
+      "author": "工位爆金币",
+      "version": 7,
+      "schemaVersion": 1,
+      "minAppVersion": "0.7.0",
+      "preview": "island.maple-instructor-v7.png",
+      "url": "island.maple-instructor-v7.zip",
+      "bytes": 14347237,
+      "sha256": "dce5dbd9478a9080f1a2eaf1dad0a8e66e0e0abf73e65ac1743e4dfeb1746628",
+      "previewSha256": "b8f442092580e2c67ba3cae5c3168a92538fd5161416b8360aedce020cb70705"
+    },
+    {
+      "theme": {
+        "id": "island.maple",
+        "name": "冒险岛"
+      },
+      "role": {
+        "id": "mage",
+        "name": "冰雷魔导师"
+      },
+      "author": "工位爆金币",
+      "version": 7,
+      "schemaVersion": 1,
+      "minAppVersion": "0.7.0",
+      "preview": "island.maple-mage-v7.png",
+      "url": "island.maple-mage-v7.zip",
+      "bytes": 12334286,
+      "sha256": "cec3b783926e943ab4f5b48335c4ae23fb2bff3c81930017b5dbbda1a1d0d94a",
+      "previewSha256": "59f0df87a3ac97622d9808a87f283d996becf3415120deab889c507a7168e5b0"
+    },
+    {
+      "theme": {
+        "id": "island.maple",
+        "name": "冒险岛"
+      },
+      "role": {
+        "id": "thief",
+        "name": "飞侠"
+      },
+      "author": "工位爆金币",
+      "version": 5,
+      "schemaVersion": 1,
+      "minAppVersion": "0.7.0",
+      "preview": "island.maple-thief-v5.png",
+      "url": "island.maple-thief-v5.zip",
+      "bytes": 14499138,
+      "sha256": "fe6ff07204c88c972e104464c247dedbd805d0c7fba0d7f143a9a875bfc17d71",
+      "previewSha256": "d0f76e9defb51ebdbb520d570d06363a24665860900ade273bf6ec639a7247e2"
+    },
+    {
+      "theme": {
+        "id": "legacy.journey",
+        "name": "西游记"
+      },
+      "role": {
+        "id": "village",
+        "name": "悟空与八戒"
+      },
+      "author": "工位爆金币",
+      "version": 1,
+      "schemaVersion": 1,
+      "minAppVersion": "0.5.0",
+      "preview": "legacy.journey-village-v1.png",
+      "url": "legacy.journey-village-v1.zip",
+      "bytes": 725744,
+      "sha256": "017381e798ed077d17f83fd37415989be57975d680f6d1ba0ef9a7d7e5b1093b",
+      "previewSha256": "ae6c4886bc397219e494ae07905631b6b2a94bd3a47a0c7ff8a969c4e2be9b60"
+    },
+    {
+      "theme": {
+        "id": "rift.lol",
+        "name": "LOL"
+      },
+      "role": {
+        "id": "cards",
+        "name": "卡牌"
+      },
+      "author": "工位爆金币",
+      "version": 2,
+      "schemaVersion": 1,
+      "minAppVersion": "0.7.0",
+      "preview": "rift.lol-cards-v2.png",
+      "url": "rift.lol-cards-v2.zip",
+      "bytes": 8780763,
+      "sha256": "cb826683df9e5c6465a73403398d0e293c6860ecd5374bb085deddbc844fa6c0",
+      "previewSha256": "8bb9a0c42271e6a1509adc67683d4d028f03f9009c87afffe5100af6d9bb9abb"
+    },
+    {
+      "theme": {
+        "id": "rift.lol",
+        "name": "LOL"
+      },
+      "role": {
+        "id": "ornn",
+        "name": "奥恩"
+      },
+      "author": "工位爆金币",
+      "version": 2,
+      "schemaVersion": 1,
+      "minAppVersion": "0.7.0",
+      "preview": "rift.lol-ornn-v2.png",
+      "url": "rift.lol-ornn-v2.zip",
+      "bytes": 13407962,
+      "sha256": "f03a0aa635c77e93d2af64ecaa2dbeb46a8c83a0be05c96203b6f006ee3782ca",
+      "previewSha256": "70c15f454da2a8fab4207d7cb96bad5f94ee79d965799c5a96829bfaa92c6424"
+    },
+    {
+      "theme": {
         "id": "rift.lol",
         "name": "LOL"
       },
@@ -45,6 +425,25 @@
         "name": "DNF"
       },
       "role": {
+        "id": "abyss",
+        "name": "深渊剑士"
+      },
+      "author": "工位爆金币",
+      "version": 2,
+      "schemaVersion": 1,
+      "minAppVersion": "0.7.0",
+      "preview": "studio.dungeon-abyss-v2.png",
+      "url": "studio.dungeon-abyss-v2.zip",
+      "bytes": 11804131,
+      "sha256": "2c10f75466239f51022949d0d9773650aed3cd5a482e745da73e306faec599a0",
+      "previewSha256": "a5f5a9dbc9d485a987a52e7bad50fcef4626bc2438b01c658754ac4c478823f5"
+    },
+    {
+      "theme": {
+        "id": "studio.dungeon",
+        "name": "DNF"
+      },
+      "role": {
         "id": "kiri",
         "name": "凯丽"
       },
@@ -57,6 +456,25 @@
       "bytes": 12049079,
       "sha256": "addb4779f1802a92f9c6cf385395b7d885d8eba95ef8df3e0f1004a9b7f42098",
       "previewSha256": "988280ac3346db8f92b067eaf02add46a95fece114a20064594e435c121e818a"
+    },
+    {
+      "theme": {
+        "id": "studio.dungeon",
+        "name": "DNF"
+      },
+      "role": {
+        "id": "recycle",
+        "name": "分解师"
+      },
+      "author": "工位爆金币",
+      "version": 2,
+      "schemaVersion": 1,
+      "minAppVersion": "0.7.0",
+      "preview": "studio.dungeon-recycle-v2.png",
+      "url": "studio.dungeon-recycle-v2.zip",
+      "bytes": 12593255,
+      "sha256": "127b52d3af41f7122fb5bf603444fae6c068a0c722aa56b4d42bbe9f3b36951d",
+      "previewSha256": "04955cca6318170a561bebe73e9d1da9b77e949a1fe899f60ed798fafa6a3a61"
     }
   ]
 }

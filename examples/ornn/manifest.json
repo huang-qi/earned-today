@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "version": 2,
+  "author": "工位爆金币",
+  "theme": { "id": "rift.lol", "name": "LOL" },
+  "role": { "id": "ornn", "name": "奥恩" },
+  "note": "大羊顶回去了。等等，小羊怎么又冲过来了？",
+  "sheet": { "scale": 4, "columns": 5, "rows": 9 },
+  "clips": {
+    "idle": { "start": 0, "count": 9, "fps": 4 },
+    "earn": { "start": 9, "count": 16, "fps": 13 },
+    "bonus": { "start": 25, "count": 15, "fps": 7 },
+    "rest": { "start": 40, "count": 5, "fps": 2 }
+  },
+  "drop": { "frame": 9, "x": 149, "y": 73 },
+  "loot": { "title": "装备栏", "levels": ["金币", "布甲", "斑比的熔渣", "日炎圣盾", "神装库"] },
+  "effects": { "preset": "arcade", "accent": "#FF9D31", "intensity": 0.84 }
+}

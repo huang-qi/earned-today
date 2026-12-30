@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "version": 3,
+  "author": "工位爆金币",
+  "theme": {
+    "id": "desk.ark",
+    "name": "明日方舟"
+  },
+  "role": {
+    "id": "texas",
+    "name": "德克萨斯"
+  },
+  "note": "刚签完一单，新订单就把德克萨斯埋得只剩两只狼耳。",
+  "sheet": {
+    "scale": 2,
+    "columns": 8,
+    "rows": 8
+  },
+  "clips": {
+    "idle": {
+      "start": 0,
+      "count": 8,
+      "fps": 4
+    },
+    "earn": {
+      "start": 8,
+      "count": 24,
+      "fps": 15
+    },
+    "bonus": {
+      "start": 32,
+      "count": 28,
+      "fps": 12
+    },
+    "rest": {
+      "start": 60,
+      "count": 4,
+      "fps": 2
+    }
+  },
+  "drop": {
+    "x": 234,
+    "y": 76,
+    "frame": 11
+  },
+  "effects": {
+    "preset": "soft",
+    "accent": "#20CFFF",
+    "intensity": 0.73
+  },
+  "loot": {
+    "title": "仓库",
+    "levels": [
+      "龙门币",
+      "赤金",
+      "合成玉",
+      "至纯源石",
+      "集装箱"
+    ]
+  }
+}

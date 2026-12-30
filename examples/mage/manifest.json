@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "version": 7,
+  "author": "工位爆金币",
+  "theme": {
+    "id": "island.maple",
+    "name": "冒险岛"
+  },
+  "role": {
+    "id": "mage",
+    "name": "冰雷魔导师"
+  },
+  "note": "冰雷打中了绿水灵。下一发冰球弹回来，冻住了自己！",
+  "sheet": {
+    "scale": 4,
+    "columns": 5,
+    "rows": 9
+  },
+  "clips": {
+    "idle": {
+      "start": 0,
+      "count": 5,
+      "fps": 3
+    },
+    "earn": {
+      "start": 5,
+      "count": 17,
+      "fps": 11
+    },
+    "bonus": {
+      "start": 22,
+      "count": 19,
+      "fps": 8
+    },
+    "rest": {
+      "start": 41,
+      "count": 4,
+      "fps": 2
+    }
+  },
+  "drop": {
+    "frame": 9,
+    "x": 211,
+    "y": 87
+  },
+  "effects": {
+    "preset": "pixel",
+    "accent": "#4BD9FF",
+    "intensity": 0.73
+  },
+  "loot": {
+    "title": "道具栏",
+    "levels": [
+      "金币",
+      "红色药水",
+      "魔法密林回城卷",
+      "蓝宝石长杖",
+      "钱袋"
+    ]
+  }
+}

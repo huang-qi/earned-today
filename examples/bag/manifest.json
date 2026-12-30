@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "version": 3,
+  "author": "工位爆金币",
+  "theme": {
+    "id": "desk.ark",
+    "name": "明日方舟"
+  },
+  "role": {
+    "id": "bag",
+    "name": "寻访包"
+  },
+  "note": "白光熄灭，合上的包突然跳起。六颗星冲出金焰，最后一颗差点被夹住。",
+  "sheet": {
+    "scale": 2,
+    "columns": 8,
+    "rows": 8
+  },
+  "clips": {
+    "idle": {
+      "start": 0,
+      "count": 8,
+      "fps": 4
+    },
+    "earn": {
+      "start": 8,
+      "count": 24,
+      "fps": 15
+    },
+    "bonus": {
+      "start": 32,
+      "count": 28,
+      "fps": 12
+    },
+    "rest": {
+      "start": 60,
+      "count": 4,
+      "fps": 2
+    }
+  },
+  "drop": {
+    "x": 216,
+    "y": 48,
+    "frame": 11
+  },
+  "effects": {
+    "preset": "soft",
+    "accent": "#A1C9FF",
+    "intensity": 0.73
+  },
+  "loot": {
+    "title": "仓库",
+    "levels": [
+      "龙门币",
+      "赤金",
+      "合成玉",
+      "至纯源石",
+      "集装箱"
+    ]
+  }
+}

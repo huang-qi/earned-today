@@ -15,7 +15,7 @@
 
 | [Mac版下载](https://github.com/huang-qi/earned-today/releases/download/v0.15.0-beta.1/Earned-Today-0.15.0-beta.1-macOS-arm64.zip) | [Windows版下载](https://github.com/huang-qi/earned-today/releases/download/v0.15.0-beta.1/Earned-Today-0.15.0-beta.1-Windows-x64.zip) |
 | :--- | :--- |
-| Apple Silicon（M系列）。解压后拖入「应用程序」。本版采用本地临时签名，尚无Apple公证。[首次打开与终端命令](docs/install.md#mac) | Windows 11 x64。右键选择「全部提取」，双击「工位爆金币.exe」。请保留同目录的SDL3.dll。[验证情况](docs/install.md#windows) |
+| Apple Silicon（M系列）。解压后拖入「应用程序」。临时签名，未经Apple公证。[首次打开与终端命令](docs/install.md#mac) | Windows 11 x64。右键选择「全部提取」，双击「工位爆金币.exe」。请保留同目录的SDL3.dll。[验证情况](docs/install.md#windows) |
 
 ## 今天谁陪你上班？
 
@@ -24,9 +24,14 @@
 | ![橘猫收竿](docs/showcase/cat.gif) | ![狗头补兵和炮车彩蛋](docs/showcase/pass.gif) | ![凯丽强化铁勺](docs/showcase/forge.gif) |
 | 随应用附带 | [下载狗头 ZIP](https://raw.githubusercontent.com/huang-qi/earned-today/main/catalog/v1/rift.lol-pass-v1.zip) | [下载凯丽 ZIP](https://raw.githubusercontent.com/huang-qi/earned-today/main/catalog/v1/studio.dungeon-kiri-v3.zip) |
 
+| 红狼 · 三角洲行动 | 德克萨斯 · 明日方舟 | 鲁班七号 · 王者荣耀 |
+| :---: | :---: | :---: |
+| ![红狼](catalog/v1/desk.delta-wolf-v3.png) | ![德克萨斯](catalog/v1/desk.ark-texas-v3.png) | ![鲁班七号](catalog/v1/desk.hok-luban-v4.png) |
+| [下载红狼 ZIP](https://raw.githubusercontent.com/huang-qi/earned-today/main/catalog/v1/desk.delta-wolf-v3.zip) | [下载德克萨斯 ZIP](https://raw.githubusercontent.com/huang-qi/earned-today/main/catalog/v1/desk.ark-texas-v3.zip) | [下载鲁班七号 ZIP](https://raw.githubusercontent.com/huang-qi/earned-today/main/catalog/v1/desk.hok-luban-v4.zip) |
+
 打开 **设置 → 角色与画面 → 商城**，选择角色并下载，点「保存」。也可以把上面的外观ZIP直接拖到挂件上。外观包保持压缩，安装后可以离线使用。
 
-[浏览外观素材库](docs/skins.md)　·　[下载兔骑士示例](https://raw.githubusercontent.com/huang-qi/earned-today/main/catalog/v1/demo.forest-rabbit-v1.zip)　·　[投稿原创外观](https://github.com/huang-qi/earned-today/issues/new?template=appearance.yml)
+[浏览全部25套外观 · 9个主题](docs/skins.md)　·　[下载兔骑士示例](https://raw.githubusercontent.com/huang-qi/earned-today/main/catalog/v1/demo.forest-rabbit-v1.zip)　·　[投稿原创外观](https://github.com/huang-qi/earned-today/issues/new?template=appearance.yml)
 
 ## 从上班到收工
 

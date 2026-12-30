@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "version": 1,
+  "author": "工位爆金币",
+  "theme": {
+    "id": "legacy.journey",
+    "name": "西游记"
+  },
+  "role": {
+    "id": "village",
+    "name": "悟空与八戒"
+  },
+  "note": "悟空刚转身，八戒就掏出一块西瓜。",
+  "sheet": {
+    "scale": 1,
+    "columns": 16,
+    "rows": 13
+  },
+  "clips": {
+    "idle": {
+      "start": 0,
+      "count": 160,
+      "fps": 20
+    },
+    "earn": {
+      "start": 160,
+      "count": 32,
+      "fps": 30
+    },
+    "rest": {
+      "start": 192,
+      "count": 16,
+      "fps": 4
+    }
+  },
+  "drop": {
+    "frame": 12,
+    "x": 210,
+    "y": 63
+  },
+  "loot": {
+    "title": "盘缠",
+    "levels": [
+      "铜钱",
+      "钱串",
+      "银锭",
+      "金锭",
+      "钱庄"
+    ]
+  },
+  "effects": {
+    "preset": "mechanical"
+  }
+}

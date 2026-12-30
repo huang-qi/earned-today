@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "version": 1,
+  "author": "工位爆金币",
+  "theme": { "id": "desk.ark", "name": "明日方舟" },
+  "role": { "id": "foreman", "name": "海獭班长" },
+  "note": "刚摘下工帽，无人机又送来一单。",
+  "sheet": { "scale": 4, "columns": 5, "rows": 9 },
+  "clips": {
+    "idle": { "start": 0, "count": 5, "fps": 3 },
+    "earn": { "start": 5, "count": 16, "fps": 12 },
+    "bonus": { "start": 21, "count": 20, "fps": 9 },
+    "rest": { "start": 41, "count": 4, "fps": 2 }
+  },
+  "drop": { "frame": 7, "x": 113, "y": 120 },
+  "loot": { "title": "仓库", "levels": ["龙门币", "赤金", "合成玉", "至纯源石", "集装箱"] },
+  "effects": { "preset": "mechanical", "accent": "#2EA8DE", "intensity": 0.65 }
+}

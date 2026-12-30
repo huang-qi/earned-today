@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "version": 2,
+  "author": "工位爆金币",
+  "theme": { "id": "desk.delta", "name": "三角洲行动" },
+  "role": { "id": "goose", "name": "丢包鹅" },
+  "note": "试车场丢包撤离，冲到绿烟前，又舍不得那一包物资。",
+  "sheet": { "scale": 4, "columns": 5, "rows": 7 },
+  "clips": {
+    "idle": { "start": 0, "count": 5, "fps": 3 },
+    "earn": { "start": 5, "count": 12, "fps": 10 },
+    "bonus": { "start": 17, "count": 14, "fps": 7 },
+    "rest": { "start": 31, "count": 4, "fps": 2 }
+  },
+  "drop": { "frame": 5, "x": 77, "y": 119 },
+  "loot": { "title": "物资", "levels": ["哈夫币", "万足金条", "显卡", "非洲之心", "保险箱"] },
+  "effects": { "preset": "mechanical", "accent": "#58EBAA", "intensity": 0.74 }
+}

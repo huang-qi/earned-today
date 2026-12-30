@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "version": 7,
+  "author": "工位爆金币",
+  "theme": {
+    "id": "island.maple",
+    "name": "冒险岛"
+  },
+  "role": {
+    "id": "instructor",
+    "name": "神射手"
+  },
+  "note": "跳射压扁了花蘑菇。它把自己当成箭，弹回来撞翻了神射手！",
+  "sheet": {
+    "scale": 4,
+    "columns": 5,
+    "rows": 9
+  },
+  "clips": {
+    "idle": {
+      "start": 0,
+      "count": 5,
+      "fps": 3
+    },
+    "earn": {
+      "start": 5,
+      "count": 17,
+      "fps": 11
+    },
+    "bonus": {
+      "start": 22,
+      "count": 19,
+      "fps": 8
+    },
+    "rest": {
+      "start": 41,
+      "count": 4,
+      "fps": 2
+    }
+  },
+  "drop": {
+    "frame": 9,
+    "x": 214,
+    "y": 82
+  },
+  "effects": {
+    "preset": "pixel",
+    "accent": "#7EF6FF",
+    "intensity": 0.73
+  },
+  "loot": {
+    "title": "道具栏",
+    "levels": [
+      "金币",
+      "红色药水",
+      "射手村回城卷",
+      "枫叶弓",
+      "钱袋"
+    ]
+  }
+}
